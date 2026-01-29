@@ -1,0 +1,130 @@
+/* custom styles (no CSS-in-JS) */
+:root{
+  --brand-dark: #111;
+  --muted: #666;
+}
+
+.container-max {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+/* brand logo box */
+.brand-logo{
+  width:34px;
+  height:34px;
+  background:var(--brand-dark);
+  color:#fff;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:6px;
+  font-weight:700;
+}
+
+/* hero */
+.hero {
+  padding: 56px 16px;
+  text-align: center;
+  /* background-image: url('/Images/img-1.png'); */
+  background-image: url('../public/Images/img-1.png');
+  background-size: cover;
+  background-position: center;
+  color: #111;
+}
+
+.hero .overlay {
+  background: rgba(255,255,255,0.85);
+  padding: 68px 44px;
+  border-radius: 12px;
+  display: inline-block;
+  max-width: 900px;
+}
+
+/* footer */
+.app-footer {
+  padding: 22px 12px;
+  text-align: center;
+  color: var(--muted);
+  margin-top: 28px;
+}
+/* Modal backdrop + card styles (no inline CSS in JS) */
+.modal-backdrop {
+  position: fixed;
+  inset: 0; /* top:0; left:0; right:0; bottom:0; */
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+}
+
+.modal-card {
+  width: 360px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+/* interactive card hover + steps */
+.interactive-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.interactive-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+.how-step { border-bottom: 1px dashed #eee; }
+.step-num {
+  width: 36px;
+  height: 36px;
+  background: #111;
+  color: #fff;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin-top: 6px;
+}
+.demo-card {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+.faq-item button { text-decoration: none; }
+.faq-body { padding-left: 6px; }
+
+/* hero overlay (keeps text readable on image) */
+.hero { padding: 56px 16px; text-align: center; min-height: 360px; display:flex; align-items:center; justify-content:center; }
+.hero .overlay { background: rgba(255,255,255,0.85); padding: 36px; border-radius: 12px; max-width: 980px; }
+
+/* small UI tweaks */
+.modal-card .form-control {
+  font-size: 14px;
+  padding: 10px;
+}
+.modal-card hr {
+  margin: 0.75rem 0;
+  border: none;
+  border-top: 1px solid #eee;
+}
+/* .icon-18 {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+} */
+button.btn-light.border {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button.btn-light.border:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* small spacing helpers */
+.mt-2 { margin-top: .5rem; }
+.mb-3 { margin-bottom: 1rem; }
+.mt-4 { margin-top: 1.25rem; }
+.p-4 { padding: 1rem; }

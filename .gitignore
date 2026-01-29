@@ -1,23 +1,19 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Node dependencies
+node_modules/
 
-# dependencies
-/node_modules
-/.pnp
-.pnp.js
+# Environment files (AWS keys, secrets)
+.env
+frontend/.env
+backend/.env
 
-# testing
-/coverage
+# Uploads & temp
+uploads/
+backend/uploads/
 
-# production
-/build
+# Build output
+build/
+frontend/build/
 
-# misc
-.DS_Store
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
+# Logs
 npm-debug.log*
 yarn-debug.log*
-yarn-error.log*
